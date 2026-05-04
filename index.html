@@ -1,129 +1,173 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DesignAGENCY — 고객 충성도와 만족도를 높이세요</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a href="#" class="logo">
-          <span class="logo-design">Design</span><span class="logo-agency">AGENCY</span>
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="개발자 포트폴리오 — 프로젝트, 기술 스택, 연락처" />
+  <title>Portfolio | 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-        <button
-          type="button"
-          class="nav-toggle"
-          id="navToggle"
-          aria-expanded="false"
-          aria-controls="siteNav"
-          aria-label="메뉴 열기"
-        >
-          <span class="nav-toggle-bar"></span>
-          <span class="nav-toggle-bar"></span>
-          <span class="nav-toggle-bar"></span>
-        </button>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="홈으로">Portfolio</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="메뉴 열기">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
+        <ul class="nav-list">
+          <li><a href="#about">소개</a></li>
+          <li><a href="#skills">기술</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#contact">연락</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
-          <div class="nav-links">
-            <div class="nav-item has-dropdown">
-              <button type="button" class="nav-link nav-dropdown-btn" id="servicesBtn" aria-expanded="false">
-                Services
-                <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
-                  <path d="M3 4.5L6 7.5L9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" />
-                </svg>
-              </button>
-              <ul class="dropdown" id="servicesDropdown" role="menu">
-                <li><a href="#" role="menuitem">브랜딩</a></li>
-                <li><a href="#" role="menuitem">웹 디자인</a></li>
-                <li><a href="#" role="menuitem">마케팅</a></li>
-              </ul>
-            </div>
-            <a href="#" class="nav-link">About Us</a>
-            <a href="#" class="nav-link">Contact Us</a>
-          </div>
-          <div class="nav-actions">
-            <a href="#" class="btn btn-ghost">Login</a>
-            <a href="#" class="btn btn-primary">Register</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-inner">
-          <div class="hero-content">
-            <h1 class="hero-title">Increase Your Customers Loyalty and Satisfaction</h1>
-            <p class="hero-sub">
-              We help businesses like yours earn more customers, standout from competitors, make more money
-            </p>
-            <a href="#" class="btn btn-primary btn-lg">Get Started</a>
-          </div>
-
-          <div class="hero-visual">
-            <div class="hero-deco hero-deco--diamond d1" aria-hidden="true"></div>
-            <div class="hero-deco hero-deco--diamond d2" aria-hidden="true"></div>
-            <div class="hero-deco hero-deco--diamond d3" aria-hidden="true"></div>
-
-            <div class="float-icon float-icon--green f1" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-              </svg>
-            </div>
-            <div class="float-icon float-icon--orange f2" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
-                <path d="M20 6L9 17l-5-5" />
-              </svg>
-            </div>
-            <div class="float-icon float-icon--green f3" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-              </svg>
-            </div>
-            <div class="float-icon float-icon--orange f4" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 8v4l3 3" />
-              </svg>
-            </div>
-
-            <figure class="hero-figure">
-              <!-- 로컬 이미지 사용 시: src="assets/hero.png" 로 변경 -->
-              <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a4?w=640&h=800&fit=crop&q=80"
-                alt="노트북을 든 전문가"
-                width="480"
-                height="600"
-                loading="eager"
-                class="hero-img"
-              />
-            </figure>
-          </div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-kicker reveal">안녕하세요,</p>
+        <h1 id="hero-title" class="hero-title reveal reveal-delay-1">
+          <span class="hero-name">이름</span>입니다.<br />
+          <span class="hero-role">프론트엔드 개발자</span>
+        </h1>
+        <p class="hero-desc reveal reveal-delay-2">
+          사용자 경험을 중심에 두고, 깔끔한 인터페이스와 안정적인 코드를 만듭니다.
+        </p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a class="btn btn-primary" href="#projects">작업 보기</a>
+          <a class="btn btn-ghost" href="#contact">연락하기</a>
         </div>
-      </section>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
 
-      <section class="partners" aria-label="파트너사">
-        <div class="partners-inner">
-          <ul class="partner-logos">
-            <li class="partner partner-google">Google</li>
-            <li class="partner partner-trello">Trello</li>
-            <li class="partner partner-monday">monday.com</li>
-            <li class="partner partner-notion">Notion</li>
-            <li class="partner partner-slack">Slack</li>
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title">소개</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              웹 표준과 접근성을 지키면서도 빠르게 변하는 도구들을 배우는 것을 좋아합니다.
+              팀과 함께 문제를 정의하고, 작은 단위로 검증하며 개선하는 방식으로 일합니다.
+            </p>
+            <p>
+              이 사이트는 HTML, CSS, JavaScript만으로 구성되어 있습니다. 내용은
+              <code>index.html</code>에서 바로 수정할 수 있습니다.
+            </p>
+          </div>
+          <ul class="about-highlights reveal">
+            <li><strong>관심 분야</strong> UI 컴포넌트, 성능, DX</li>
+            <li><strong>협업</strong> Git, 코드 리뷰, 문서화</li>
+            <li><strong>위치</strong> 대한민국 (원격 협업 가능)</li>
           </ul>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">기술 스택</h2>
+        <ul class="skill-tags reveal" id="skillTags">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>Git</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">프로젝트</h2>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-card-inner">
+              <span class="project-tag">웹</span>
+              <h3 class="project-title">대시보드 UI</h3>
+              <p class="project-desc">차트와 테이블이 있는 관리자 화면. 반응형 레이아웃과 다크 모드.</p>
+              <div class="project-links">
+                <a href="#" class="link-arrow">데모</a>
+                <a href="#" class="link-arrow muted">코드</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card-inner">
+              <span class="project-tag">앱</span>
+              <h3 class="project-title">할 일 앱</h3>
+              <p class="project-desc">로컬 스토리지 연동, 필터·정렬, 키보드 단축키.</p>
+              <div class="project-links">
+                <a href="#" class="link-arrow">데모</a>
+                <a href="#" class="link-arrow muted">코드</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card-inner">
+              <span class="project-tag">오픈소스</span>
+              <h3 class="project-title">CLI 도구</h3>
+              <p class="project-desc">반복 작업을 자동화하는 작은 Node 스크립트 모음.</p>
+              <div class="project-links">
+                <a href="#" class="link-arrow muted">문서</a>
+                <a href="#" class="link-arrow">코드</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">연락</h2>
+        <p class="contact-lead reveal">프로젝트나 협업 제안이 있으시면 메시지를 남겨 주세요.</p>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label class="field">
+            <span class="field-label">이름</span>
+            <input type="text" name="name" id="contactName" autocomplete="name" required placeholder="홍길동" />
+          </label>
+          <label class="field">
+            <span class="field-label">이메일</span>
+            <input type="email" name="email" id="contactEmail" autocomplete="email" required placeholder="you@example.com" />
+          </label>
+          <label class="field field-full">
+            <span class="field-label">메시지</span>
+            <textarea name="message" id="contactMessage" rows="4" required placeholder="내용을 입력해 주세요."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-submit">보내기</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <p>© <span id="year"></span> Portfolio. Built with HTML, CSS &amp; JS.</p>
+        <p class="footer-path">프로젝트 경로: C:\Users\info\OneDrive\Desktop\vibe-coding\MakeSamepleWebsite</p>
+      </div>
+      <a class="footer-top" href="#top">맨 위로</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>

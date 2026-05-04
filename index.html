@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DesignAGENCY — 고객 충성도와 만족도를 높이세요</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#" class="logo">
+          <span class="logo-design">Design</span><span class="logo-agency">AGENCY</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="메뉴 열기"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
+          <div class="nav-links">
+            <div class="nav-item has-dropdown">
+              <button type="button" class="nav-link nav-dropdown-btn" id="servicesBtn" aria-expanded="false">
+                Services
+                <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                  <path d="M3 4.5L6 7.5L9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+              <ul class="dropdown" id="servicesDropdown" role="menu">
+                <li><a href="#" role="menuitem">브랜딩</a></li>
+                <li><a href="#" role="menuitem">웹 디자인</a></li>
+                <li><a href="#" role="menuitem">마케팅</a></li>
+              </ul>
+            </div>
+            <a href="#" class="nav-link">About Us</a>
+            <a href="#" class="nav-link">Contact Us</a>
+          </div>
+          <div class="nav-actions">
+            <a href="#" class="btn btn-ghost">Login</a>
+            <a href="#" class="btn btn-primary">Register</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <h1 class="hero-title">Increase Your Customers Loyalty and Satisfaction</h1>
+            <p class="hero-sub">
+              We help businesses like yours earn more customers, standout from competitors, make more money
+            </p>
+            <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-deco hero-deco--diamond d1" aria-hidden="true"></div>
+            <div class="hero-deco hero-deco--diamond d2" aria-hidden="true"></div>
+            <div class="hero-deco hero-deco--diamond d3" aria-hidden="true"></div>
+
+            <div class="float-icon float-icon--green f1" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="float-icon float-icon--orange f2" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            </div>
+            <div class="float-icon float-icon--green f3" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <div class="float-icon float-icon--orange f4" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 8v4l3 3" />
+              </svg>
+            </div>
+
+            <figure class="hero-figure">
+              <!-- 로컬 이미지 사용 시: src="assets/hero.png" 로 변경 -->
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a4?w=640&h=800&fit=crop&q=80"
+                alt="노트북을 든 전문가"
+                width="480"
+                height="600"
+                loading="eager"
+                class="hero-img"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="partners" aria-label="파트너사">
+        <div class="partners-inner">
+          <ul class="partner-logos">
+            <li class="partner partner-google">Google</li>
+            <li class="partner partner-trello">Trello</li>
+            <li class="partner partner-monday">monday.com</li>
+            <li class="partner partner-notion">Notion</li>
+            <li class="partner partner-slack">Slack</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
